@@ -52,7 +52,8 @@
       "nanoid": ">=3.3.18 <4",
       "mysql2": ">=3.23.1",
       "fast-uri": ">=4.2.3",
-      "markdown-it": ">=15.0.3"
+      "markdown-it": ">=15.0.3",
+      "minimatch": ">=11.0.8"
     }
   }
 }
